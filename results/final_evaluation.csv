@@ -1,0 +1,4 @@
+Dataset,Trials,Windows,Accuracy (%),Macro F1 (%)
+train,48,96,100.0,100.0
+test,24,48,93.75,93.7037037037037
+robustness,24,48,97.91666666666666,97.90849673202615
